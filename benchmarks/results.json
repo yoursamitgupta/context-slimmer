@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "tool": "context-slimmer",
+  "version": "0.1.0",
+  "timestamp_utc": "2026-12-13T18:50:50.090Z",
+  "duration_ms": 1.642,
+  "status": "ok",
+  "metrics": {
+    "files_scanned": 6,
+    "raw_tokens": 5342,
+    "slim_tokens": 1075,
+    "saved_percent": 79.9,
+    "median_ms": 1.642
+  }
+}
